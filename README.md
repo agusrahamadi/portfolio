@@ -32,6 +32,7 @@ Digital agency di Banjarbaru, Kalimantan Selatan, sejak 2017.
 | 10 | [**Game Mengenal Warna**](#game-mengenal-warna) | Game edukasi mengenal warna untuk anak | PHP Native, MySQL, Web Audio | [▶ Tonton](https://youtu.be/OWNfpG1NGQk) |
 | 11 | [**Game English SD**](#game-english-sd) | Game edukasi vocabulary Bahasa Inggris SD | PHP Native, MySQL, Mobile-first | [▶ Tonton](https://youtu.be/qzN1Cn2MNuM) |
 | 12 | [**Maunulis**](#maunulis) | Website penerbit buku + CMS admin | PHP Native, MySQL, HTML/CSS/JS | [▶ Tonton](https://youtu.be/nL7xEFVWn_s) |
+| 13 | [**SpeedShop61**](#speedshop61) | POS & inventori sparepart multi-toko | PHP Native, MySQL, FIFO, Bluetooth Print | [▶ Tonton](https://youtu.be/xmTgMAZAs04) |
 
 ---
 
@@ -416,6 +417,42 @@ Digital agency di Banjarbaru, Kalimantan Selatan, sejak 2017.
 </p>
 
 <p align="center"><img src="assets/maunulis/web.jpg" width="100%"></p>
+
+</details>
+
+---
+
+<a id="speedshop61"></a>
+## 13. SpeedShop61
+
+**POS & inventori sparepart multi-toko** · _Klien – toko sparepart & aksesoris motor (Banjarbaru & Amuntai)_
+
+[![Video SpeedShop61](assets/speedshop61/cover.jpg)](https://youtu.be/xmTgMAZAs04)
+
+<sub>▶ Klik gambar untuk menonton video dokumentasi di YouTube</sub>
+
+**Fitur utama**
+
+- POS kasir dengan varian barang (ukuran/warna/tipe) & cetak struk printer Bluetooth
+- Stok multi-cabang (gudang + 2 toko) dan transfer stok antar toko
+- Laporan laba metode FIFO, HPP per batch barang masuk
+- Retur customer & supplier, tukar barang, void transaksi
+- Faktur penjualan grosir dengan PPN, export Excel/PDF
+- Landing page toko dengan tombol WhatsApp
+
+**Teknologi:** `PHP Native` · `MySQL` · `Bootstrap 4` · `Chart.js` · `FIFO`
+
+**Live:** https://speedshop61.store
+
+<details>
+<summary><b>Lihat screenshot</b></summary>
+<br>
+
+<p align="center">
+  <img src="assets/speedshop61/hp1.jpg" width="220"> <img src="assets/speedshop61/hp2.jpg" width="220"> <img src="assets/speedshop61/hp3.jpg" width="220">
+</p>
+
+<p align="center"><img src="assets/speedshop61/web.jpg" width="100%"></p>
 
 </details>
 
