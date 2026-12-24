@@ -33,6 +33,9 @@ Digital agency di Banjarbaru, Kalimantan Selatan, sejak 2017.
 | 11 | [**Game English SD**](#game-english-sd) | Game edukasi vocabulary Bahasa Inggris SD | PHP Native, MySQL, Mobile-first | [▶ Tonton](https://youtu.be/qzN1Cn2MNuM) |
 | 12 | [**Maunulis**](#maunulis) | Website penerbit buku + CMS admin | PHP Native, MySQL, HTML/CSS/JS | [▶ Tonton](https://youtu.be/nL7xEFVWn_s) |
 | 13 | [**SpeedShop61**](#speedshop61) | POS & inventori sparepart multi-toko | PHP Native, MySQL, FIFO, Bluetooth Print | [▶ Tonton](https://youtu.be/xmTgMAZAs04) |
+| 14 | [**Cipta The Studio**](#cipta-the-studio) | Keuangan & pengajuan dana proyek interior | PHP Native, MySQL, Bootstrap | [▶ Tonton](https://youtu.be/RpbE6EpEEKg) |
+| 15 | [**Translucent Studio**](#translucent-studio) | Keuangan, otorisasi bertingkat & gudang FIFO | PHP Native, MySQL, FIFO | [▶ Tonton](https://youtu.be/DL5zsghBRIg) |
+| 16 | [**Desa Durian Bungkuk**](#desa-durian-bungkuk) | Website desa + layanan surat online warga | PHP Native, MySQL, Dompdf, WhatsApp API | [▶ Tonton](https://youtu.be/xwaTsdIuIl8) |
 
 ---
 
@@ -453,6 +456,108 @@ Digital agency di Banjarbaru, Kalimantan Selatan, sejak 2017.
 </p>
 
 <p align="center"><img src="assets/SpeedShop61/10-admin-dashboard.jpg" width="100%"></p>
+
+</details>
+
+---
+
+<a id="cipta-the-studio"></a>
+## 14. Cipta The Studio
+
+**Aplikasi keuangan & pengajuan dana proyek interior** · _Klien – studio desain interior_
+
+[![Video Cipta The Studio](assets/CiptaStudio/00-cover-portofolio.jpg)](https://youtu.be/RpbE6EpEEKg)
+
+<sub>▶ Klik gambar untuk menonton video dokumentasi di YouTube</sub>
+
+**Fitur utama**
+
+- Dashboard owner: saldo 3 rekening, dompet digital, project & vendor
+- Transaksi per rekening dengan filter tanggal, project & kategori
+- Pengajuan dana: menunggu → koreksi → terbayarkan
+- Nilai project, piutang klien & utang vendor/tukang
+- Hak akses per role (owner, finance, admin purchasing, gudang)
+- Tampilan HP seperti aplikasi, export Excel
+
+**Teknologi:** `PHP Native` · `MySQL` · `Bootstrap` · `DataTables`
+
+<details>
+<summary><b>Lihat screenshot</b></summary>
+<br>
+
+<p align="center">
+  <img src="assets/CiptaStudio/02-hp-dashboard-owner.jpg" width="220"> <img src="assets/CiptaStudio/04-hp-detail-project.jpg" width="220"> <img src="assets/CiptaStudio/06-hp-pengajuan-transaksi.jpg" width="220">
+</p>
+
+<p align="center"><img src="assets/CiptaStudio/08-web-dashboard-owner.jpg" width="100%"></p>
+
+</details>
+
+---
+
+<a id="translucent-studio"></a>
+## 15. Translucent Studio
+
+**Keuangan, otorisasi transaksi bertingkat & gudang FIFO** · _Klien – kontraktor interior_
+
+[![Video Translucent Studio](assets/Transluncent/00-cover-portofolio.jpg)](https://youtu.be/DL5zsghBRIg)
+
+<sub>▶ Klik gambar untuk menonton video dokumentasi di YouTube</sub>
+
+**Fitur utama**
+
+- Pengajuan pengeluaran → otorisasi → dibayarkan → selesai
+- Notifikasi transaksi yang menunggu persetujuan di dashboard
+- Multi rekening, dompet digital & kartu e-money
+- Pembayaran & sisa tagihan per project
+- Gudang barang masuk/keluar metode FIFO per batch
+- Gaji & kasbon karyawan dan tukang, cetak laporan PDF/Excel
+
+**Teknologi:** `PHP Native` · `MySQL` · `Bootstrap` · `DataTables` · `FIFO`
+
+<details>
+<summary><b>Lihat screenshot</b></summary>
+<br>
+
+<p align="center">
+  <img src="assets/Transluncent/02-hp-dashboard.jpg" width="220"> <img src="assets/Transluncent/03-hp-otorisasi-pengajuan.jpg" width="220"> <img src="assets/Transluncent/06-hp-barang-masuk-gudang.jpg" width="220">
+</p>
+
+<p align="center"><img src="assets/Transluncent/09-web-otorisasi-rekening.jpg" width="100%"></p>
+
+</details>
+
+---
+
+<a id="desa-durian-bungkuk"></a>
+## 16. Desa Durian Bungkuk
+
+**Website desa + layanan surat online warga** · _Klien – Pemerintah Desa Durian Bungkuk, Tanah Laut_
+
+[![Video Desa Durian Bungkuk](assets/DurianBungkuk/00-cover-portofolio.jpg)](https://youtu.be/xwaTsdIuIl8)
+
+<sub>▶ Klik gambar untuk menonton video dokumentasi di YouTube</sub>
+
+**Fitur utama**
+
+- Website desa: profil, visi-misi, sejarah, berita, galeri & kontak
+- Warga login pakai NIK dan ajukan surat dari HP
+- Lacak status surat: diajukan → verifikasi → proses → selesai
+- Admin desa kelola data warga & kartu keluarga
+- Surat PDF otomatis dengan kop desa & QR verifikasi, 28 template surat
+- Notifikasi WhatsApp ke warga saat surat selesai
+
+**Teknologi:** `PHP Native` · `MySQL` · `Dompdf` · `QR Code` · `WhatsApp API`
+
+<details>
+<summary><b>Lihat screenshot</b></summary>
+<br>
+
+<p align="center">
+  <img src="assets/DurianBungkuk/01-hp-beranda-publik.jpg" width="220"> <img src="assets/DurianBungkuk/13-hp-warga-ajukan-surat.jpg" width="220"> <img src="assets/DurianBungkuk/05-hp-admin-manajemen-surat.jpg" width="220">
+</p>
+
+<p align="center"><img src="assets/DurianBungkuk/16-web-beranda.jpg" width="100%"></p>
 
 </details>
 
