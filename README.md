@@ -427,7 +427,7 @@ Digital agency di Banjarbaru, Kalimantan Selatan, sejak 2017.
 
 **POS & inventori sparepart multi-toko** · _Klien – toko sparepart & aksesoris motor (Banjarbaru & Amuntai)_
 
-[![Video SpeedShop61](assets/speedshop61/cover.jpg)](https://youtu.be/xmTgMAZAs04)
+[![Video SpeedShop61](assets/SpeedShop61/00-cover-portofolio.jpg)](https://youtu.be/xmTgMAZAs04)
 
 <sub>▶ Klik gambar untuk menonton video dokumentasi di YouTube</sub>
 
@@ -449,10 +449,10 @@ Digital agency di Banjarbaru, Kalimantan Selatan, sejak 2017.
 <br>
 
 <p align="center">
-  <img src="assets/speedshop61/hp1.jpg" width="220"> <img src="assets/speedshop61/hp2.jpg" width="220"> <img src="assets/speedshop61/hp3.jpg" width="220">
+  <img src="assets/SpeedShop61/01-hp-landing-page.jpg" width="220"> <img src="assets/SpeedShop61/04-hp-kasir-pos.jpg" width="220"> <img src="assets/SpeedShop61/06-hp-admin-dashboard.jpg" width="220">
 </p>
 
-<p align="center"><img src="assets/speedshop61/web.jpg" width="100%"></p>
+<p align="center"><img src="assets/SpeedShop61/10-admin-dashboard.jpg" width="100%"></p>
 
 </details>
 
